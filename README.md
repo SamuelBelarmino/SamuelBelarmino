@@ -15,4 +15,6 @@ height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/m
 ---
 </br>
 
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=SamuelBelarmino&theme=tokyonight&layout=compact&hide_progress=true)
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=SamuelBelarmino&layout=compact&theme=transparent)
+
+

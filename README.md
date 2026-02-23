@@ -1,7 +1,7 @@
 # Hi, I'm Samuel Belarmino 👋🏼
 
 
-I am a Backend Developer, and I enjoy integrating *Cloud* and *AI* into my applications and systems.
+I am a Backend Developer, and I enjoy integrating *DevOps* practices and *AI* into my applications and systems.
 ---
 </br>
 
